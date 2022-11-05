@@ -8,4 +8,4 @@ Base VersionはJR8PPGさんの作成した[MorseRunnerJA 1.68.2](https://github.
 
 * MorseRunnerJA Ver.1.68.4
 
-   MorseRunnerJA Ver.1.68.3に加えてALL Yokohama Contestモードを追加した。
+   MorseRunnerJA Ver.1.68.3に加えてオール横浜コンテストモードを追加した。
