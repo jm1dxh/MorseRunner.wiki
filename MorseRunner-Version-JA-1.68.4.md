@@ -1,8 +1,8 @@
 MorseRunner for JA Contest, add ALL Yokohama Contest.
 
-* Ver JA 1.68.3の機能に加えてALL Yokohama Contestの機能を追加しました．
+* Ver JA 1.68.3の機能に加えてオール横浜コンテストの機能を追加しました．
 
-* 2022年のALL Yokohama Contestにログを提出した局が呼んできます．
+* 2022年のオール横浜コンテストにログを提出した局が呼んできます．
 
 * ただし、電話モードのみで参加した局であってもCWで呼んできます．
 
