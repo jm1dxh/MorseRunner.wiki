@@ -1,5 +1,4 @@
-Welcome to the MorseRunner wiki!
-# MorseRunner Version 1.68.3
+# MorseRunner Version JA 1.68.3
 MorseRunner for JA Contest add DX Station CW Speed control.
 
 * JR8PPG Takaさんの作成した[MorseRunner for JA Contest (Ver.1.68.2)](https://github.com/jr8ppg/MorseRunner/releases/tag/MorseRunnerJA_1.68.2)にDX局が送信するCW Speedを設定する機能を追加しました．
