@@ -1,6 +1,6 @@
 Welcome to the MorseRunner wiki!
 
-Base VersionはJR8PPGさんの作成したMorseRunnerJA Ver.1.68.2です。
+Base VersionはJR8PPGさんの作成した[MorseRunnerJA 1.68.2](https://github.com/jr8ppg/MorseRunner/releases/tag/MorseRunnerJA_1.68.2)です。
 
 * MorseRunnerJA Ver.1.68.3
 
